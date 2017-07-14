@@ -4,7 +4,7 @@ Seja Bem-vindo ao *wiki* simple-php!
 
 ### Um pouco mais sobre o simple-php
 
-O simple-php é uma aplicação/micro-framework projetada para aplicações *web* com um grau de complexidade baixo e que não necessitam de tantos recursos, pois as frameworks disponíveis para o uso são extremamente grandes e apresentam recursos que muitas vezes não serão utilizados, deixando-a assim seu projeto enorme e com pouco código aproveitado que o framework disponibiliza. Já com o simple-php o aproveitamento do código disponibilizado é quase que 100%, pois apresenta somente os recursos necessários que um desenvolvedor normalmente usa.
+O simple-php é uma aplicação/micro-framework projetada para aplicações *web* com um grau de complexidade baixo e que não necessitam de tantos recursos, pois as frameworks disponíveis para o uso são extensas e apresentam recursos que muitas vezes não serão utilizados, deixando-a assim seu projeto enorme e com pouco código aproveitado que a framework disponibiliza. Já com o simple-php, o aproveitamento do código disponível é praticamente 100%, já que as funcionalidades disponibilizadas são essenciais nas aplicações.
 
 ### Recursos 
 
