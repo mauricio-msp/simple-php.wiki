@@ -8,7 +8,7 @@ O simple-php é uma aplicação/micro-framework projetada para aplicações *web
 
 # Recursos 
 
-- DRouter - um gerenciador de rotas simples, pequeno e de fácil uso.
-- PHP ActiveRecord - um ORM que facilita o tratamento e manipulação dos dados com um SGBD.
-- Twig Template - uma engine que compila modelos para códigos PHP para serem usados nas *views*/páginas da aplicação de uma forma mais amigável, organizado e padronizado.
-- PHP Dotenv - uma aplicação que esconde/oculta dados importantes da aplicação que não podem ser visíveis ao público, como por exemplo no site do Github. Exemplo de dados: informações da conexão com o SGBD e Servidores de E-mail. 
+- [DRouter](https://github.com/lukasdev/DRouter) - um gerenciador de rotas simples, pequeno e de fácil uso.
+- [PHP ActiveRecord](http://www.phpactiverecord.org/) - um ORM que facilita o tratamento e manipulação dos dados com um SGBD.
+- [Twig Template](https://twig.symfony.com) - uma engine que compila modelos para códigos PHP para serem usados nas *views*/páginas da aplicação de uma forma mais amigável, organizado e padronizado.
+- [PHP Dotenv](https://github.com/vlucas/phpdotenv) - uma aplicação que esconde/oculta dados importantes da aplicação que não podem ser visíveis ao público, como por exemplo no site do Github. Exemplo de dados: informações da conexão com o SGBD e Servidores de E-mail. 
