@@ -6,7 +6,7 @@ Após a instalação do simple-php em seu ambiente de desenvolvimento, você dev
 ``` php 
    # CONFIG BASE URL #
     
-   BASE_URL = http://127.0.0.1/simple-php
+   BASE_URL = http://127.0.0.1/simple-php/
 ```
 
 Você irá alterar a base da URL de acordo com as configurações do seu servidor apache.
