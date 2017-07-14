@@ -1,4 +1,4 @@
-# Instalação
+### Instalação
 
 Após a instalação do simple-php em seu ambiente de desenvolvimento, você deverá fazer a seguinte alteração no aquivo __.env__ que se encontra na raiz do projeto.
 
