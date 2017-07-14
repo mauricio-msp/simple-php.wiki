@@ -1,1 +1,1 @@
-                              Copyright © 2017, simple-php • Todos os direitos reservados.
+                           Copyright © 2017, simple-php • Todos os direitos reservados.
