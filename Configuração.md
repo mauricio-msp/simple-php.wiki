@@ -29,3 +29,18 @@ Você irá alterar a base da URL de acordo com as configurações do seu servido
 ```
 
 Configurar sua URL base de acordo com alguns dos exemplos acima. Por exemplo, o simple-php se encontra no servidor apache WAMP, logo a configuração da URL base esta igual ao exemplo 1, pois essa é a configuração padrão do WAMP.
+
+### Outro exemplo
+
+Caso você desenvolva usando um __Virtual Host__, basta adicionar seu endereço normalmente no arquivo __.env__
+
+``` php 
+   # CONFIG BASE URL #
+   
+   // Exemplo 1
+   BASE_URL = http://simplephp.web/
+
+   // Exemplo 2
+   BASE_URL = http://127.0.0.7/
+```
+
